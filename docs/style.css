@@ -3329,7 +3329,6 @@ nav.navbar-jelajahnusa {
 /* !important digunakan untuk memberikan prioritas lebih tinggi
    pada suatu aturan CSS agar mengalahkan aturan lain yang sama. */
 
-
 /* =================================
    HERO BACKGROUND
 ================================= */
@@ -3453,7 +3452,6 @@ nav.navbar-jelajahnusa {
     border-bottom: 1px solid #eeeeee;
   }
 }
-
 
 @media (min-width: 768px) {
   #booking .booking-fields-row {
